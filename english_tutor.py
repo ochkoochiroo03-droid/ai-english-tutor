@@ -36,6 +36,15 @@ while True:
         chat_history = chat_history[:1]
         print("Chat cleared!\n")
         continue
+    
+    if user_input.lower() == "save":
+        with open("chat_log.txt", "w", encoding="utf-8") as f:
+            for msg in chat_history:
+                if msg["role"] != "system":
+                    role = "You" if msg["role"] == "user" else "Tutor"
+                    f.write(f"{role}: {msg['content']}\n\n")
+        print("Chat saved to chat_log.txt!\n")
+        continue
 
     chat_history.append({"role": "user", "content": user_input})
 

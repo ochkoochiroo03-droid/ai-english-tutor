@@ -1,0 +1,4 @@
+You: Намайг хэн гэдэг вэ ?
+
+Tutor: You are asking "Who am I?" (Таныг өөрсдийг хэн гэдэг вэ?). Let's talk about self-introduction, and a related tech term is "profile" (профайл), which refers to a person's online presence. (Чадлыг арга зэрэгтэйгээр өөрсдийг танилцуулах).
+
